@@ -1,0 +1,222 @@
+cleanup	Set up job	﻿2026-12-09T14:45:58.9798297Z Current runner version: '2.338.2'
+cleanup	Set up job	2026-12-09T14:45:58.9827514Z ##[group]Runner Image Provisioner
+cleanup	Set up job	2026-12-09T14:45:58.9828533Z Hosted Compute Agent
+cleanup	Set up job	2026-12-09T14:45:58.9829159Z Version: 20261111.635
+cleanup	Set up job	2026-12-09T14:45:58.9829806Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+cleanup	Set up job	2026-12-09T14:45:58.9830712Z Build Date: 2026-11-11T01:49:01Z
+cleanup	Set up job	2026-12-09T14:45:58.9831431Z Worker ID: {801da761-1dcb-406d-bfaf-33b1f9a2621e}
+cleanup	Set up job	2026-12-09T14:45:58.9832224Z Region: northcentralus
+cleanup	Set up job	2026-12-09T14:45:58.9832846Z Cloud: Azure
+cleanup	Set up job	2026-12-09T14:45:58.9833407Z ##[endgroup]
+cleanup	Set up job	2026-12-09T14:45:58.9834893Z ##[group]Operating System
+cleanup	Set up job	2026-12-09T14:45:58.9835746Z Ubuntu
+cleanup	Set up job	2026-12-09T14:45:58.9836542Z 26.04.1
+cleanup	Set up job	2026-12-09T14:45:58.9837107Z LTS
+cleanup	Set up job	2026-12-09T14:45:58.9837647Z ##[endgroup]
+cleanup	Set up job	2026-12-09T14:45:58.9838323Z ##[group]Runner Image
+cleanup	Set up job	2026-12-09T14:45:58.9838960Z Image: ubuntu-26.04
+cleanup	Set up job	2026-12-09T14:45:58.9839544Z Version: 20261129.15.1
+cleanup	Set up job	2026-12-09T14:45:58.9840699Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+cleanup	Set up job	2026-12-09T14:45:58.9842594Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+cleanup	Set up job	2026-12-09T14:45:58.9843588Z ##[endgroup]
+cleanup	Set up job	2026-12-09T14:45:58.9844802Z ##[group]GITHUB_TOKEN Permissions
+cleanup	Set up job	2026-12-09T14:45:58.9847336Z Metadata: read
+cleanup	Set up job	2026-12-09T14:45:58.9848009Z Packages: write
+cleanup	Set up job	2026-12-09T14:45:58.9848714Z ##[endgroup]
+cleanup	Set up job	2026-12-09T14:45:58.9850874Z Secret source: Actions
+cleanup	Set up job	2026-12-09T14:45:58.9851955Z Cache mode: write
+cleanup	Set up job	2026-12-09T14:45:58.9852987Z Prepare workflow directory
+cleanup	Set up job	2026-12-09T14:45:59.0198884Z Prepare all required actions
+cleanup	Set up job	2026-12-09T14:45:59.0273140Z Getting action download info
+cleanup	Set up job	2026-12-09T14:45:59.3983348Z Download action repository 'dataaxiom/ghcr-cleanup-action@v1' (SHA:ac45a8c04b1eb4b27974ca79a0a74f344c93664b)
+cleanup	Set up job	2026-12-09T14:45:59.9314109Z Complete job name: cleanup
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	﻿2026-12-09T14:46:00.0354793Z ##[group]Run dataaxiom/ghcr-cleanup-action@v1
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:00.0356314Z with:
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:00.0356895Z   delete-untagged: true
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:00.0357597Z   dry-run: true
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:00.0367193Z   token: ***
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:00.0367808Z   write-summary: true
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:00.0368475Z   manifest-cache: true
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:00.0369336Z ##[endgroup]
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:00.3333512Z ***** In dry run mode - No packages will be deleted *****
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:00.6998983Z ##[group]Runtime configuration
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:00.7000261Z token owns package          false
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:00.7001272Z project owner               ghactionstestszw
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:00.7002431Z package                     ex-05-01e-publish-packages
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:00.7003647Z delete-untagged             true
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:00.7004559Z dry-run                     true
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:00.7006286Z log-level                   INFO
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:00.7008345Z ##[endgroup]
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:00.7010123Z ##[group][ex-05-01e-publish-packages] Restoring manifest cache
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:00.8168986Z manifest cache: no prior cache found, cold start
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:00.8171077Z ##[endgroup]
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:01.7842752Z ##[group][ex-05-01e-publish-packages] Loaded package data (24)
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:01.7844011Z 1731763811 sha256:958eb143c24b0cdf9ddfe2772794644e9d3eeadfe2eee8e3cf03b4d492338d92 edge
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:01.7845088Z 1731763716 sha256:1238641edf57f024808fa5142257519517d81aa223918b2c5d3f62460064284c 
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:01.7846236Z 1731763625 sha256:109533882eb19db10fd8fdb96b98fe6232982dd52280dafb374ec6ba23f871f2 
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:01.7847259Z 1731757049 sha256:f65a7f4a1ef9f205eee56bb78f199139736ec026c69effd33fd994aa3d72a2ff 
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:01.7848294Z 1731756840 sha256:826b4c191d7c42a484d2f6bd6a7d2dea8ceb2cc3f64738a8e5eb4557af365e1e 
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:01.7849349Z 1731756734 sha256:503e6f69bb86f02d975b4f93b97e49c1c85954c3837606ed9cf321a3d68e7046 
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:01.7850388Z 1731750017 sha256:6f8c6bba918d1e9d57f019ef1dc50577d1480c46003eabafa0e008a0a410bff9 
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:01.7851554Z 1731749924 sha256:ba8c2ac8b98c7357d9ec79d807beb835eafc5fca8070d29e51fc069a01c9d602 
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:01.7853324Z 1731749848 sha256:668aab21bda0327449e9466b4cfa2887d9e7cd8f63cabe24e3ef2d8a2018d673 
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:01.7854439Z 1731706873 sha256:deb7dbc2af3346ecd28726cf17455f00ad5c9dcca2a7d52fd84b6f75b2c79696 1.0.1 latest
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:01.7855562Z 1731706793 sha256:929cb14e17174cb191addcb660811ed3e5d692d301b98734460f0c46b7782ad6 
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:01.7856832Z 1731706680 sha256:9b429b5ccc7ee3807b0a9064772e0cd8a9956615c05957248ade3c0b0d09d4f2 
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:01.7857912Z 1731691772 sha256:f96e8eff97378af88f9006859f20fd6ef6bb592d57ce5bf7bd05c5fde066e7b2 1.0.0
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:01.7858982Z 1731691686 sha256:0d5aad30236ea6bbf743832ffabd8c0e21416c75378af8e9bcd969c944ac6d02 
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:01.7860058Z 1731691581 sha256:dbe36b857d889168085b469f996d339fa7a18a5c84c905324c688db19a0d81a1 
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:01.7861108Z 1731604438 sha256:a47725240b8a0ad253492542c6706878e900e6b8d9c84d0d3dfe63eeecb04844 v1.0.0
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:01.7862223Z 1731604325 sha256:52853f619161d32638cef832a6c0cd5fffea41e8d356d6ed9af2e2575e9beefe 
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:01.7863239Z 1731604236 sha256:480b60fa6a5891af4738a166cc9d2fb1d12c2176979033f9866c47f963c1fdfe 
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:01.7864246Z 1731586203 sha256:e37216277afd23fed8fa139790f85d4c37e308c413781d3b1d564ead916c03d5 
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:01.7865196Z 1731586072 sha256:87990650ba2f1a20dbca201d37d5f824b036e100c43bbc69355730504d67fba1 
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:01.7866272Z 1731585971 sha256:f138b9a51013e42160082ddc6362358403599ed5365754a0b09ac9b62f2beffe 
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:01.7867132Z 1731571889 sha256:58ea147f622aa17a4409d5852931dabeb231f4a4e6294609752c89d4608421dc 
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:01.7867780Z 1731571799 sha256:92cefa5fba61bdf4686bfbecbbea1e009a36e92ef2b6e838dd57408dc1894138 
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:01.7868393Z 1731571543 sha256:d3cc3ac5d9016e5b4c718cd2a80bf966d6b525ebd90e006e376c80d93615d61d 
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:01.7869196Z ##[endgroup]
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:01.7869752Z ##[group][ex-05-01e-publish-packages] Loading manifests
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:02.6550116Z loaded 24 manifests
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:02.6551311Z ##[endgroup]
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:02.6558089Z ##[group][ex-05-01e-publish-packages] Finding all untagged images to delete (4)
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:02.6558998Z sha256:f65a7f4a1ef9f205eee56bb78f199139736ec026c69effd33fd994aa3d72a2ff
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:02.6559795Z sha256:6f8c6bba918d1e9d57f019ef1dc50577d1480c46003eabafa0e008a0a410bff9
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:02.6560554Z sha256:e37216277afd23fed8fa139790f85d4c37e308c413781d3b1d564ead916c03d5
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:02.6561359Z sha256:58ea147f622aa17a4409d5852931dabeb231f4a4e6294609752c89d4608421dc
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:02.6562192Z ##[endgroup]
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:02.6562839Z ##[group][ex-05-01e-publish-packages] Deleting packages
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:02.6565867Z  deleting package id: 1731757049 digest: sha256:f65a7f4a1ef9f205eee56bb78f199139736ec026c69effd33fd994aa3d72a2ff
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:02.6567232Z  deleting package id: 1731756734 digest: sha256:503e6f69bb86f02d975b4f93b97e49c1c85954c3837606ed9cf321a3d68e7046 architecture: amd64
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:02.6568805Z  deleting package id: 1731756840 digest: sha256:826b4c191d7c42a484d2f6bd6a7d2dea8ceb2cc3f64738a8e5eb4557af365e1e application/vnd.in-toto+json
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:02.6570277Z  deleting package id: 1731750017 digest: sha256:6f8c6bba918d1e9d57f019ef1dc50577d1480c46003eabafa0e008a0a410bff9
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:02.6571598Z  deleting package id: 1731749848 digest: sha256:668aab21bda0327449e9466b4cfa2887d9e7cd8f63cabe24e3ef2d8a2018d673 architecture: amd64
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:02.6573109Z  deleting package id: 1731749924 digest: sha256:ba8c2ac8b98c7357d9ec79d807beb835eafc5fca8070d29e51fc069a01c9d602 application/vnd.in-toto+json
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:02.6574474Z  deleting package id: 1731586203 digest: sha256:e37216277afd23fed8fa139790f85d4c37e308c413781d3b1d564ead916c03d5
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:02.6575998Z  deleting package id: 1731585971 digest: sha256:f138b9a51013e42160082ddc6362358403599ed5365754a0b09ac9b62f2beffe architecture: amd64
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:02.6577510Z  deleting package id: 1731586072 digest: sha256:87990650ba2f1a20dbca201d37d5f824b036e100c43bbc69355730504d67fba1 application/vnd.in-toto+json
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:02.6579346Z  deleting package id: 1731571889 digest: sha256:58ea147f622aa17a4409d5852931dabeb231f4a4e6294609752c89d4608421dc
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:02.6580676Z  deleting package id: 1731571543 digest: sha256:d3cc3ac5d9016e5b4c718cd2a80bf966d6b525ebd90e006e376c80d93615d61d architecture: amd64
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:02.6582188Z  deleting package id: 1731571799 digest: sha256:92cefa5fba61bdf4686bfbecbbea1e009a36e92ef2b6e838dd57408dc1894138 application/vnd.in-toto+json
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:02.6583177Z manifest cache: pruned 12 stale entries
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:02.6583945Z ##[endgroup]
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:02.6584657Z ##[group][ex-05-01e-publish-packages] Cleanup statistics
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:02.6585218Z multi architecture images deleted = 4
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:02.6585888Z total images deleted = 12
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:02.6586493Z ##[endgroup]
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:02.6587190Z ##[group][ex-05-01e-publish-packages] Saving manifest cache
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:02.6721787Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/ex-05-01e-publish-packages/ex-05-01e-publish-packages --files-from manifest.txt --use-compress-program zstdmt
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:02.9421326Z Sent 2265 of 2265 (100.0%), 0.0 MBs/sec
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:03.1312818Z manifest cache: saved 12 entries as ghcr-manifest-v2-ghactionstestszw-ex-05-01e-publish-packages-48327860820
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:03.1313979Z manifest cache: 0/24 digests served from cache (0%), 24 fetched from registry
+cleanup	Run dataaxiom/ghcr-cleanup-action@v1	2026-12-09T14:46:03.1314962Z ##[endgroup]
+cleanup	Complete job	﻿2026-12-09T14:46:03.1699512Z Cleaning up orphan processes
+verify	Set up job	﻿2026-12-09T14:46:08.3867554Z Current runner version: '2.338.2'
+verify	Set up job	2026-12-09T14:46:08.3896601Z ##[group]Runner Image Provisioner
+verify	Set up job	2026-12-09T14:46:08.3897712Z Hosted Compute Agent
+verify	Set up job	2026-12-09T14:46:08.3898492Z Version: 20261207.648
+verify	Set up job	2026-12-09T14:46:08.3899408Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+verify	Set up job	2026-12-09T14:46:08.3900174Z Build Date: 2026-12-07T12:11:09Z
+verify	Set up job	2026-12-09T14:46:08.3900930Z Worker ID: {516a66ab-d812-44d7-9d4f-32e2272c3858}
+verify	Set up job	2026-12-09T14:46:08.3901639Z Region: southcentralus
+verify	Set up job	2026-12-09T14:46:08.3902212Z Cloud: Azure
+verify	Set up job	2026-12-09T14:46:08.3902759Z ##[endgroup]
+verify	Set up job	2026-12-09T14:46:08.3904310Z ##[group]Operating System
+verify	Set up job	2026-12-09T14:46:08.3904993Z Ubuntu
+verify	Set up job	2026-12-09T14:46:08.3905512Z 26.04.1
+verify	Set up job	2026-12-09T14:46:08.3906028Z LTS
+verify	Set up job	2026-12-09T14:46:08.3906554Z ##[endgroup]
+verify	Set up job	2026-12-09T14:46:08.3907118Z ##[group]Runner Image
+verify	Set up job	2026-12-09T14:46:08.3907727Z Image: ubuntu-26.04
+verify	Set up job	2026-12-09T14:46:08.3908327Z Version: 20261207.23.1
+verify	Set up job	2026-12-09T14:46:08.3909707Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261207.23/images/ubuntu/Ubuntu2604-Readme.md
+verify	Set up job	2026-12-09T14:46:08.3911541Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261207.23
+verify	Set up job	2026-12-09T14:46:08.3912508Z ##[endgroup]
+verify	Set up job	2026-12-09T14:46:08.3913656Z ##[group]GITHUB_TOKEN Permissions
+verify	Set up job	2026-12-09T14:46:08.3916085Z Metadata: read
+verify	Set up job	2026-12-09T14:46:08.3916684Z Packages: read
+verify	Set up job	2026-12-09T14:46:08.3917829Z ##[endgroup]
+verify	Set up job	2026-12-09T14:46:08.3920510Z Secret source: Actions
+verify	Set up job	2026-12-09T14:46:08.3921495Z Cache mode: write
+verify	Set up job	2026-12-09T14:46:08.3922179Z Prepare workflow directory
+verify	Set up job	2026-12-09T14:46:08.4299466Z Prepare all required actions
+verify	Set up job	2026-12-09T14:46:08.4375299Z Getting action download info
+verify	Set up job	2026-12-09T14:46:08.8177369Z Download action repository 'docker/login-action@v4' (SHA:8aa5831fb8d48d8f76594c7ddde61ae58019f550)
+verify	Set up job	2026-12-09T14:46:09.6159438Z Complete job name: verify
+verify	Run docker/login-action@v4	﻿2026-12-09T14:46:09.7144072Z ##[group]Run docker/login-action@v4
+verify	Run docker/login-action@v4	2026-12-09T14:46:09.7145891Z with:
+verify	Run docker/login-action@v4	2026-12-09T14:46:09.7147019Z   registry: ghcr.io
+verify	Run docker/login-action@v4	2026-12-09T14:46:09.7148425Z   username: maklipsa
+verify	Run docker/login-action@v4	2026-12-09T14:46:09.7158389Z   password: ***
+verify	Run docker/login-action@v4	2026-12-09T14:46:09.7159704Z   logout: true
+verify	Run docker/login-action@v4	2026-12-09T14:46:09.7160996Z ##[endgroup]
+verify	Run docker/login-action@v4	2026-12-09T14:46:10.1462058Z Logging into ghcr.io...
+verify	Run docker/login-action@v4	2026-12-09T14:46:11.3473690Z Login Succeeded!
+verify	Tagged images must still be pullable	﻿2026-12-09T14:46:11.3692207Z ##[group]Run image="ghcr.io/${GITHUB_REPOSITORY,,}"
+verify	Tagged images must still be pullable	2026-12-09T14:46:11.3693080Z ^[[36;1mimage="ghcr.io/${GITHUB_REPOSITORY,,}"^[[0m
+verify	Tagged images must still be pullable	2026-12-09T14:46:11.3693713Z ^[[36;1mfor tag in latest edge 1.0.0 1.0.1; do^[[0m
+verify	Tagged images must still be pullable	2026-12-09T14:46:11.3694314Z ^[[36;1m  docker pull "$image:$tag"^[[0m
+verify	Tagged images must still be pullable	2026-12-09T14:46:11.3694835Z ^[[36;1mdone^[[0m
+verify	Tagged images must still be pullable	2026-12-09T14:46:11.3729520Z shell: /usr/bin/bash -e {0}
+verify	Tagged images must still be pullable	2026-12-09T14:46:11.3730249Z ##[endgroup]
+verify	Tagged images must still be pullable	2026-12-09T14:46:12.7727148Z latest: Pulling from ghactionstestszw/ex-05-01e-publish-packages
+verify	Tagged images must still be pullable	2026-12-09T14:46:13.8071729Z 272cbe758287: Pulling fs layer
+verify	Tagged images must still be pullable	2026-12-09T14:46:13.8072972Z 96001c9779a1: Pulling fs layer
+verify	Tagged images must still be pullable	2026-12-09T14:46:13.8073961Z 3623869d224d: Pulling fs layer
+verify	Tagged images must still be pullable	2026-12-09T14:46:13.8074576Z 85b05bfd25bc: Pulling fs layer
+verify	Tagged images must still be pullable	2026-12-09T14:46:13.8075352Z e9820988621b: Pulling fs layer
+verify	Tagged images must still be pullable	2026-12-09T14:46:13.8075979Z 45c702048e06: Pulling fs layer
+verify	Tagged images must still be pullable	2026-12-09T14:46:13.8076562Z e5f8fe67c1e1: Pulling fs layer
+verify	Tagged images must still be pullable	2026-12-09T14:46:13.8077239Z fbbe454312b9: Pulling fs layer
+verify	Tagged images must still be pullable	2026-12-09T14:46:13.8077962Z 881fc932939e: Pulling fs layer
+verify	Tagged images must still be pullable	2026-12-09T14:46:14.2001953Z 08802ecca9f4: Download complete
+verify	Tagged images must still be pullable	2026-12-09T14:46:14.3009972Z 96001c9779a1: Download complete
+verify	Tagged images must still be pullable	2026-12-09T14:46:14.3016400Z e9820988621b: Download complete
+verify	Tagged images must still be pullable	2026-12-09T14:46:14.3017128Z fbbe454312b9: Download complete
+verify	Tagged images must still be pullable	2026-12-09T14:46:14.3019185Z 85b05bfd25bc: Download complete
+verify	Tagged images must still be pullable	2026-12-09T14:46:14.4006989Z 881fc932939e: Download complete
+verify	Tagged images must still be pullable	2026-12-09T14:46:14.4014172Z 45c702048e06: Download complete
+verify	Tagged images must still be pullable	2026-12-09T14:46:14.4018167Z 272cbe758287: Download complete
+verify	Tagged images must still be pullable	2026-12-09T14:46:14.5086863Z 881fc932939e: Pull complete
+verify	Tagged images must still be pullable	2026-12-09T14:46:14.6003050Z e5f8fe67c1e1: Download complete
+verify	Tagged images must still be pullable	2026-12-09T14:46:14.7014763Z 96001c9779a1: Pull complete
+verify	Tagged images must still be pullable	2026-12-09T14:46:14.7026550Z e9820988621b: Pull complete
+verify	Tagged images must still be pullable	2026-12-09T14:46:14.7048128Z fbbe454312b9: Pull complete
+verify	Tagged images must still be pullable	2026-12-09T14:46:14.7065165Z 85b05bfd25bc: Pull complete
+verify	Tagged images must still be pullable	2026-12-09T14:46:14.7085181Z 272cbe758287: Pull complete
+verify	Tagged images must still be pullable	2026-12-09T14:46:15.4004292Z 3623869d224d: Download complete
+verify	Tagged images must still be pullable	2026-12-09T14:46:15.4067021Z 3623869d224d: Pull complete
+verify	Tagged images must still be pullable	2026-12-09T14:46:15.6802880Z 45c702048e06: Pull complete
+verify	Tagged images must still be pullable	2026-12-09T14:46:15.6833574Z e5f8fe67c1e1: Pull complete
+verify	Tagged images must still be pullable	2026-12-09T14:46:15.6835401Z Digest: sha256:deb7dbc2af3346ecd28726cf17455f00ad5c9dcca2a7d52fd84b6f75b2c79696
+verify	Tagged images must still be pullable	2026-12-09T14:46:15.6837468Z Status: Downloaded newer image for ghcr.io/ghactionstestszw/ex-05-01e-publish-packages:latest
+verify	Tagged images must still be pullable	2026-12-09T14:46:15.6847032Z ghcr.io/ghactionstestszw/ex-05-01e-publish-packages:latest
+verify	Tagged images must still be pullable	2026-12-09T14:46:16.8066228Z edge: Pulling from ghactionstestszw/ex-05-01e-publish-packages
+verify	Tagged images must still be pullable	2026-12-09T14:46:17.9570776Z 5ff0bd0e3893: Pulling fs layer
+verify	Tagged images must still be pullable	2026-12-09T14:46:18.4098611Z e7d6b5513a54: Download complete
+verify	Tagged images must still be pullable	2026-12-09T14:46:18.4318703Z 5ff0bd0e3893: Download complete
+verify	Tagged images must still be pullable	2026-12-09T14:46:18.4334387Z 5ff0bd0e3893: Pull complete
+verify	Tagged images must still be pullable	2026-12-09T14:46:18.4335360Z Digest: sha256:958eb143c24b0cdf9ddfe2772794644e9d3eeadfe2eee8e3cf03b4d492338d92
+verify	Tagged images must still be pullable	2026-12-09T14:46:18.4336302Z Status: Downloaded newer image for ghcr.io/ghactionstestszw/ex-05-01e-publish-packages:edge
+verify	Tagged images must still be pullable	2026-12-09T14:46:18.4345651Z ghcr.io/ghactionstestszw/ex-05-01e-publish-packages:edge
+verify	Tagged images must still be pullable	2026-12-09T14:46:19.9615661Z 1.0.0: Pulling from ghactionstestszw/ex-05-01e-publish-packages
+verify	Tagged images must still be pullable	2026-12-09T14:46:21.0766963Z 60e2f26074b0: Pulling fs layer
+verify	Tagged images must still be pullable	2026-12-09T14:46:21.4580121Z 8ca69fb59dde: Download complete
+verify	Tagged images must still be pullable	2026-12-09T14:46:21.5572585Z 60e2f26074b0: Download complete
+verify	Tagged images must still be pullable	2026-12-09T14:46:21.5729031Z 60e2f26074b0: Pull complete
+verify	Tagged images must still be pullable	2026-12-09T14:46:21.5731231Z Digest: sha256:f96e8eff97378af88f9006859f20fd6ef6bb592d57ce5bf7bd05c5fde066e7b2
+verify	Tagged images must still be pullable	2026-12-09T14:46:21.5732106Z Status: Downloaded newer image for ghcr.io/ghactionstestszw/ex-05-01e-publish-packages:1.0.0
+verify	Tagged images must still be pullable	2026-12-09T14:46:21.5744544Z ghcr.io/ghactionstestszw/ex-05-01e-publish-packages:1.0.0
+verify	Tagged images must still be pullable	2026-12-09T14:46:22.4530508Z 1.0.1: Pulling from ghactionstestszw/ex-05-01e-publish-packages
+verify	Tagged images must still be pullable	2026-12-09T14:46:22.9244165Z Digest: sha256:deb7dbc2af3346ecd28726cf17455f00ad5c9dcca2a7d52fd84b6f75b2c79696
+verify	Tagged images must still be pullable	2026-12-09T14:46:22.9245304Z Status: Downloaded newer image for ghcr.io/ghactionstestszw/ex-05-01e-publish-packages:1.0.1
+verify	Tagged images must still be pullable	2026-12-09T14:46:22.9253208Z ghcr.io/ghactionstestszw/ex-05-01e-publish-packages:1.0.1
+verify	Post Run docker/login-action@v4	﻿2026-12-09T14:46:22.9421564Z Post job cleanup.
+verify	Post Run docker/login-action@v4	2026-12-09T14:46:23.1626018Z ##[group]Logout from ghcr.io
+verify	Post Run docker/login-action@v4	2026-12-09T14:46:23.1686166Z [command]/usr/bin/docker logout ghcr.io
+verify	Post Run docker/login-action@v4	2026-12-09T14:46:23.1868004Z Removing login credentials for ghcr.io
+verify	Post Run docker/login-action@v4	2026-12-09T14:46:23.1897771Z ##[endgroup]
+verify	Post Run docker/login-action@v4	2026-12-09T14:46:23.1899458Z ##[group]Post cache
+verify	Post Run docker/login-action@v4	2026-12-09T14:46:23.1902010Z State not set
+verify	Post Run docker/login-action@v4	2026-12-09T14:46:23.1902871Z ##[endgroup]
+verify	Complete job	﻿2026-12-09T14:46:23.2047988Z Cleaning up orphan processes

@@ -1,0 +1,27 @@
+name: Delete packages (helper, cleanup after the exercise run)
+
+on:
+  workflow_dispatch:
+    inputs:
+      packages:
+        description: "type/name pairs, space separated (e.g. container/foo npm/foo)"
+        required: true
+
+permissions:
+  packages: write
+
+jobs:
+  delete:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          PKGS: ${{ inputs.packages }}
+        run: |
+          owner="${GITHUB_REPOSITORY_OWNER,,}"
+          rc=0
+          for p in $PKGS; do
+            echo "=== DELETE orgs/$owner/packages/$p"
+            gh api -X DELETE "orgs/$owner/packages/$p" && echo "deleted $p" || rc=1
+          done
+          exit $rc
