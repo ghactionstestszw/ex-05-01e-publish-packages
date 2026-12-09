@@ -1,7 +1,8 @@
 name: Publish Docker image
 
 on:
-  workflow_dispatch:
+  push:
+    tags: ['v*']
 
 permissions:
   contents: read
@@ -33,7 +34,9 @@ jobs:
         with:
           context: .
           push: true
-          tags: ${{ steps.name.outputs.image }}:latest
+          tags: |
+            ${{ steps.name.outputs.image }}:latest
+            ${{ steps.name.outputs.image }}:${{ github.ref_name }}
 
   smoke_test:
     needs: push_to_registry
@@ -55,4 +58,4 @@ jobs:
           docker run -d --rm -p 8080:80 --name web "$IMAGE:latest"
           sleep 2
           curl -fsS http://localhost:8080 | tee page.html
-          grep -q "Goodbye" page.html
+          grep -q "Hello from GitHub Packages" page.html
