@@ -1,2 +1,2 @@
-FROM nginx:alpine
+FROM nginx:alpine-does-not-exist
 COPY index.html /usr/share/nginx/html/index.html
