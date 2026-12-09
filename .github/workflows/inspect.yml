@@ -1,0 +1,44 @@
+name: Inspect packages (helper, not part of the exercise)
+
+on:
+  workflow_dispatch:
+    inputs:
+      names:
+        description: container package names (space separated); defaults to the repo name
+        default: ''
+      npm:
+        description: npm package name (empty = skip)
+        default: ''
+
+permissions:
+  packages: read
+  contents: read
+
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Package info
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NAMES: ${{ inputs.names }}
+          NPM: ${{ inputs.npm }}
+        run: |
+          owner="${GITHUB_REPOSITORY_OWNER,,}"
+          names="${NAMES:-${GITHUB_REPOSITORY#*/}}"
+          for n in $names; do
+            echo "=== container $n"
+            gh api "orgs/$owner/packages/container/$n" --jq '{name, visibility, repository: .repository.full_name, version_count}' || true
+            echo "--- versions (all)"
+            gh api "orgs/$owner/packages/container/$n/versions?per_page=100" --jq 'length' || true
+            echo "--- tagged versions"
+            gh api "orgs/$owner/packages/container/$n/versions?per_page=100" \
+              --jq '.[] | select(.metadata.container.tags | length > 0) | "\(.id) \(.name) \(.metadata.container.tags)"' || true
+            echo "--- deleted versions"
+            gh api "orgs/$owner/packages/container/$n/versions?state=deleted&per_page=100" --jq '.[] | "\(.id) \(.name)"' || true
+          done
+          if [ -n "$NPM" ]; then
+            echo "=== npm $NPM"
+            gh api "orgs/$owner/packages/npm/$NPM" --jq '{name, visibility, repository: .repository.full_name}' || true
+            gh api "orgs/$owner/packages/npm/$NPM/versions" --jq '.[].name' || true
+          fi
