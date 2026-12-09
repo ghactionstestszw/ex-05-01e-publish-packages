@@ -1,0 +1,7 @@
+{
+  "name": "@ghactionstestszw/ex-05-01e-publish-packages",
+  "version": "0.0.0",
+  "main": "index.js",
+  "repository": { "type": "git", "url": "https://github.com/ghactionstestszw/ex-05-01e-publish-packages.git" },
+  "publishConfig": { "registry": "https://npm.pkg.github.com" }
+}
